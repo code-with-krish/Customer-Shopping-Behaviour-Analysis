@@ -419,8 +419,8 @@ Install or prepare:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/<your-repository-name>.git
-cd <your-repository-name>
+git clone https://github.com/<code-with-krish>/<Customer-Shopping-Behaviour-Analysis>.git
+cd <Customer-Shopping-Behaviour-Analysis>
 ```
 
 Replace the placeholders with your actual GitHub username and repository name.
